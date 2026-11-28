@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Цены на бурение скважин и инженерные работы — каталог + калькулятор | Гидрострой</title>
+  <meta name="description" content="Цены на бурение скважин и строительство инженерных коммуникаций в Рязанской области. Каталог услуг, что входит в цену, дополнительные расходы и онлайн-калькулятор предварительной стоимости.">
+  <link rel="canonical" href="https://example.com/prices.html">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+<header class="site-header" id="top">
+  <div class="container">
+    <a class="logo" href="index.html" aria-label="Гидрострой — на главную"><img class="logo__mark" src="assets/img/logo.svg" alt="" width="40" height="40"><span class="logo__text">Гидрострой</span></a>
+    <nav class="nav" id="nav" aria-label="Основная навигация"><ul>
+      <li><a href="index.html">Главная</a></li><li><a href="wells.html">Бурение скважин</a></li>
+      <li><a href="prices.html" aria-current="page">Цены</a></li><li><a href="works.html">Наши работы</a></li>
+      <li><a href="engineering.html">Инженерные коммуникации</a></li><li><a href="about.html">О компании</a></li><li><a href="contacts.html">Контакты</a></li>
+    </ul></nav>
+    <div class="header__actions"><a class="header__phone" href="tel:+74910000000">[указать номер]</a><a class="btn btn--primary" href="contacts.html#form">Оставить заявку</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+  </div>
+</header>
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><div class="container"><ol>
+  <li><a href="index.html">Главная</a></li><li aria-current="page">Цены</li>
+</ol></div></nav>
+
+<main id="main">
+
+<!-- Введение -->
+<section class="section" aria-labelledby="prices-title">
+  <div class="container">
+    <div class="section__head">
+      <span class="section__eyebrow">Цены</span>
+      <h1 id="prices-title">Прозрачное ценообразование</h1>
+      <p class="section__lead">Мы стремимся к прозрачному ценообразованию. Не обычная таблица, а удобный каталог услуг.</p>
+      <p>
+        Стоимость зависит от вида работ, глубины бурения, конструкции скважины, используемых материалов и условий выполнения объекта.
+        Вы можете ознакомиться с ориентировочными ценами и получить предварительный расчёт.
+      </p>
+    </div>
+
+    <div class="price-note" style="margin-bottom:24px">
+      <strong>Важно.</strong> Не пишем просто «от 1 500 рублей за метр», если фактическая стоимость большинства заказов значительно выше.
+      Лучше объяснить, что входит в цену, какие материалы используются и какие дополнительные расходы могут возникнуть.
+      <br><br>
+      Цены отмечены <span class="price-placeholder">[цена]</span> / <span class="placeholder-chip">пример</span> —
+      <strong>внесите реальные тарифы</strong> вашей компании. Калькулятор берёт тарифы из файла
+      <span class="kbd">assets/js/pricing.js</span>; пока там стоят примерные значения, он показывает пометку «пример».
+    </div>
+
+    <!-- Что входит / доп. расходы -->
+    <div class="grid grid--3" style="margin-bottom:8px">
+      <div class="card" data-reveal>
+        <h3 class="card__title">Что входит в цену</h3>
+        <p class="card__text">Бурение, обсадные трубы/касинг, фильтр, обратная засыпка, утилизация бурового шлама, выезд техники и документация по договору. Точный состав согласуется.</p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="card__title">Какие материалы</h3>
+        <p class="card__text">Обсадные трубы, композитные касинги, фильтровая колонна, обратная засыпка, цементный раствор, оборудование обустройства. <span class="placeholder-chip">указать материалы</span></p>
+      </div>
+      <div class="card" data-reveal>
+        <h3 class="card__title">Дополнительные расходы</h3>
+        <p class="card__text">Сложные грунты, повышенная глубина, удалённость объекта, монтаж оборудования, устройство колодцев/кессона, зимние условия. Сообщаем заранее.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КАТАЛОГ УСЛУГ ===================== -->
+<section class="section section--alt" aria-labelledby="catalog-title">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <span class="section__eyebrow">Каталог услуг</span>
+      <h2 id="catalog-title">Ориентировочные цены</h2>
+      <p class="section__lead">Не просто таблица — каталог услуг с понятными единицами. Точная сумма после уточнения параметров объекта.</p>
+    </div>
+
+    <div class="grid" style="gap:24px">
+
+      <!-- Бурение скважин -->
+      <div class="table-wrap" data-reveal>
+        <table>
+          <caption>Бурение скважин</caption>
+          <thead><tr><th scope="col">Услуга</th><th scope="col" class="price-cell">Цена</th></tr></thead>
+          <tbody>
+            <tr><td>Бурение скважины на воду</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+            <tr><td>Бурение малогабаритной установкой</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+            <tr><td>Бурение артезианской скважины</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+            <tr><td>Обустройство скважины</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Монтаж насосного оборудования</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Обустройство -->
+      <div class="table-wrap" data-reveal>
+        <table>
+          <caption>Обустройство скважины</caption>
+          <thead><tr><th scope="col">Услуга</th><th scope="col" class="price-cell">Цена</th></tr></thead>
+          <tbody>
+            <tr><td>Кессон / оголовок скважины</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Монтаж насосного оборудования</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Автоматика подачи воды</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Система подачи воды в дом</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Водопровод -->
+      <div class="table-wrap" data-reveal>
+        <table>
+          <caption>Строительство водопроводов</caption>
+          <thead><tr><th scope="col">Услуга</th><th scope="col" class="price-cell">Цена</th></tr></thead>
+          <tbody>
+            <tr><td>Прокладка трубопровода</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+            <tr><td>Устройство колодцев</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Подключение объекта к водоснабжению</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Ремонт водопроводной сети</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Канализация -->
+      <div class="table-wrap" data-reveal>
+        <table>
+          <caption>Канализационные сети</caption>
+          <thead><tr><th scope="col">Услуга</th><th scope="col" class="price-cell">Цена</th></tr></thead>
+          <tbody>
+            <tr><td>Прокладка канализационной сети</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+            <tr><td>Устройство / ремонт колодцев</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Строительство локальной очистной / выгребной ямы</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Ремонт канализации</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ГНБ -->
+      <div class="table-wrap" data-reveal>
+        <table>
+          <caption>Горизонтальное направленное бурение (ГНБ)</caption>
+          <thead><tr><th scope="col">Услуга</th><th scope="col" class="price-cell">Цена</th></tr></thead>
+          <tbody>
+            <tr><td>ГНБ под дорогой / железной дорогой</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/проход</span></td></tr>
+            <tr><td>Прокол под коммуникацию</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+            <tr><td>Прокладка трубы ГНБ</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽/м</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Ремонт -->
+      <div class="table-wrap" data-reveal>
+        <table>
+          <caption>Ремонт инженерных коммуникаций</caption>
+          <thead><tr><th scope="col">Услуга</th><th scope="col" class="price-cell">Цена</th></tr></thead>
+          <tbody>
+            <tr><td>Восстановление повреждённых участков сетей</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Ремонт колодцев</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+            <tr><td>Устранение неисправностей</td><td class="price-cell"><span class="price-placeholder">от [цена] ₽</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КАЛЬКУЛЯТОР ===================== -->
+<section class="section" id="calculator" aria-labelledby="calc-title">
+  <div class="container">
+    <div class="section__head" data-reveal>
+      <span class="section__eyebrow">Калькулятор стоимости</span>
+      <h2 id="calc-title">Предварительный расчёт скважины</h2>
+      <p class="section__lead">Выберите параметры — сайт покажет предварительную стоимость. Это намного удобнее, чем звонить только чтобы узнать примерную цену.</p>
+    </div>
+
+    <div id="calc-example-banner" class="price-note" style="margin-bottom:22px" hidden>
+      <strong>Пример условный.</strong> Сейчас калькулятор работает на примерных тарифах из
+      <span class="kbd">assets/js/pricing.js</span>. Внесите реальные цены и выставьте
+      <span class="kbd">isExample: false</span>, чтобы убрать эту пометку. Итоговая стоимость зависит от конструкции скважины и условий участка.
+    </div>
+
+    <div class="calc">
+      <form class="calc__form" id="calculator-form" novalidate>
+        <div class="form" style="display:grid;gap:16px">
+          <div class="field">
+            <label for="calc-well">Тип скважины</label>
+            <select id="calc-well" name="well"></select>
+          </div>
+          <div class="field">
+            <label for="calc-depth">Предполагаемая глубина, м</label>
+            <input id="calc-depth" name="depth" type="number" min="5" max="200" step="1" value="40" inputmode="numeric">
+            <span class="hint">Окончательная глубина уточняется по ходу бурения и геологии.</span>
+          </div>
+          <div class="field">
+            <label for="calc-equipment">Тип оборудования</label>
+            <select id="calc-equipment" name="equipment"></select>
+          </div>
+          <div class="field">
+            <label for="calc-equipping">Необходимость обустройства</label>
+            <select id="calc-equipping" name="equipping"></select>
+          </div>
+          <div class="field">
+            <label for="calc-region">Район выполнения работ</label>
+            <select id="calc-region" name="region"></select>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Рассчитать</button>
+        </div>
+      </form>
+
+      <aside class="calc__result" aria-live="polite" aria-label="Результат расчёта">
+        <h3>Предварительный расчёт скважины</h3>
+        <ul class="breakdown" id="calc-breakdown"></ul>
+        <div class="calc__total"><span class="label">Итого</span><span class="value" id="calc-total">—</span></div>
+        <p class="calc__disclaimer" id="calc-note">Пример условный. Итоговая стоимость зависит от конструкции скважины и условий участка.</p>
+        <a class="btn btn--primary btn--block" href="#request-form" id="calc-to-form">Оставить заявку с этим расчётом</a>
+      </aside>
+    </div>
+
+    <!-- Статичный пример из требований -->
+    <div class="example" style="margin-top:28px" data-reveal>
+      <span class="example__title">Пример условный</span>
+      <p style="margin-bottom:10px"><strong>Предварительный расчёт скважины</strong> · Глубина: 40 м</p>
+      <ul style="margin:0 0 10px;padding-left:18px">
+        <li>Бурение: 40 × 2 500 ₽ = 100 000 ₽</li>
+        <li>Обустройство: 45 000 ₽</li>
+      </ul>
+      <p style="margin:0"><strong>Итого: 145 000 ₽</strong></p>
+      <p class="muted" style="margin:10px 0 0;font-size:.9rem">Пример условный. Итоговая стоимость зависит от конструкции скважины и условий участка.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ФОРМА НА СТРАНИЦЕ ЦЕН ===================== -->
+<section class="section section--alt" id="request-section" aria-labelledby="req-title">
+  <div class="container" style="max-width:720px">
+    <div class="section__head" style="margin-bottom:22px">
+      <span class="section__eyebrow">Закажите расчёт стоимости</span>
+      <h2 id="req-title">Расскажите, какие работы необходимо выполнить</h2>
+      <p class="section__lead">Наш специалист уточнит детали объекта и подготовит предварительный расчёт стоимости.</p>
+    </div>
+    <form class="card form" id="request-form" data-request-form data-endpoint="" data-mailto="info@example.com" novalidate>
+      <div class="form__row">
+        <div class="field"><label for="req-name">Имя <span class="req" aria-hidden="true">*</span></label><input id="req-name" name="name" type="text" required autocomplete="name"></div>
+        <div class="field"><label for="req-phone">Телефон <span class="req" aria-hidden="true">*</span></label><input id="req-phone" name="phone" type="tel" required autocomplete="tel"></div>
+      </div>
+      <div class="field"><label for="req-service">Вид работ</label><select id="req-service" name="service">
+        <option>Бурение скважины на воду</option><option>Обустройство скважины</option><option>Строительство водопровода</option>
+        <option>Канализационные сети</option><option>ГНБ</option><option>Ремонт коммуникаций</option><option>Другое</option>
+      </select></div>
+      <div class="field"><label for="req-message">Комментарий / расчёт</label><textarea id="req-message" name="message" placeholder="Параметры объекта, глубина, район…"></textarea></div>
+      <label class="field field--check"><input type="checkbox" name="consent" required><span>Согласен(на) на обработку персональных данных <span class="req" aria-hidden="true">*</span></span></label>
+      <input type="text" name="_hp" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--primary" type="submit">Оставить заявку</button>
+      <div data-form-status class="form__status" role="status" aria-live="polite" hidden></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer"><div class="container">
+  <div class="footer__grid">
+    <div class="footer__brand"><a class="logo" href="index.html"><img class="logo__mark" src="assets/img/logo.svg" alt="" width="40" height="40"><span class="logo__text">Гидрострой</span></a><p style="margin-top:12px">Бурение скважин и строительство инженерных коммуникаций.<br>Рязанская область и соседние регионы.</p></div>
+    <div><div class="footer__title">Услуги</div><ul class="footer__list"><li><a href="wells.html">Бурение скважин</a></li><li><a href="engineering-water-supply.html">Строительство водопроводов</a></li><li><a href="engineering-sewerage.html">Канализационные сети</a></li><li><a href="engineering-gnb.html">ГНБ</a></li><li><a href="prices.html">Цены и калькулятор</a></li></ul></div>
+    <div><div class="footer__title">Разделы</div><ul class="footer__list"><li><a href="works.html">Наши работы</a></li><li><a href="engineering.html">Инженерные коммуникации</a></li><li><a href="engineering-commercial.html">Коммерческие объекты</a></li><li><a href="about.html">О компании</a></li><li><a href="contacts.html">Контакты</a></li></ul></div>
+    <div><div class="footer__title">Контакты</div><ul class="footer__list"><li><a href="tel:+74910000000">[указать номер]</a></li><li><a href="mailto:info@example.com">[указать e-mail]</a></li><li>[указать адрес]</li><li>Рязанская область</li></ul></div>
+  </div>
+  <div class="footer__bottom"><span>© <span data-year>2026</span> Гидрострой. Все права защищены.</span><span>Работаем по договору · Рязанская область</span></div>
+</div></footer>
+<div class="mobile-cta" aria-label="Быстрые действия"><a class="btn btn--navy" href="tel:+74910000000">Позвонить</a><a class="btn btn--primary" href="#request-form">Заявка</a></div>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/pricing.js" defer></script>
+<script src="assets/js/calculator.js" defer></script>
+<script src="assets/js/form.js" defer></script>
+</body>
+</html>
