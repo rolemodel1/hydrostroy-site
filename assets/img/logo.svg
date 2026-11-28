@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Гидрострой">
+  <rect width="48" height="48" rx="9" fill="#0B1F33"/>
+  <path d="M14 34V14h4v8h12v-8h4v20h-4v-8H18v8h-4Z" fill="#fff"/>
+  <path d="M24 40c-4.2-4.6-6.5-7.6-6.5-10.4a6.5 6.5 0 0 1 13 0C30.5 32.4 28.2 35.4 24 40Z" fill="#0E7CC4"/>
+</svg>
